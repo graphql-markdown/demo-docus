@@ -1,6 +1,6 @@
 ---
 title: "example"
-canonical_url: "https://graphql-markdown.dev/docs/types/directives/example"
+canonical_url: "https://graphql-markdown.dev/demo-docus/docs/types/directives/example"
 ---
 # example
 
@@ -16,11 +16,11 @@ directive @example(
 
 ### Arguments
 
-#### `example`.`value`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `example`.`value`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 [View as Markdown](https://graphql-markdown.dev/demo-docus/docs/types/directives/example.md)
 
 
 ## Sitemap
 
-See the full [sitemap](https://graphql-markdown.dev/sitemap.md) for all pages.
+See the full [sitemap](https://graphql-markdown.dev/demo-docus/sitemap.md) for all pages.

@@ -1,6 +1,6 @@
 ---
 title: "ProjectEventType"
-canonical_url: "https://graphql-markdown.dev/docs/types/enums/project-event-type"
+canonical_url: "https://graphql-markdown.dev/demo-docus/docs/types/enums/project-event-type"
 ---
 # ProjectEventType
 
@@ -30,7 +30,7 @@ The project was archived.
 
 ### Member Of
 
-[`projectChanged`](https://graphql-markdown.dev/docs/operations/subscriptions/project-changed)  <badge color="neutral" size="sm" variant="subtle">
+[`projectChanged`](https://graphql-markdown.dev/demo-docus/docs/operations/subscriptions/project-changed)  <badge color="neutral" size="sm" variant="subtle">
 
 subscription
 
@@ -42,7 +42,7 @@ subscription
 
 </span>
 
-[`ProjectEvent`](https://graphql-markdown.dev/docs/types/objects/project-event)  <badge color="neutral" size="sm" variant="subtle">
+[`ProjectEvent`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project-event)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -55,4 +55,4 @@ object
 
 ## Sitemap
 
-See the full [sitemap](https://graphql-markdown.dev/sitemap.md) for all pages.
+See the full [sitemap](https://graphql-markdown.dev/demo-docus/sitemap.md) for all pages.

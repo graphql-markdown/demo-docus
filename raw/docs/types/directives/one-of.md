@@ -1,6 +1,6 @@
 ---
 title: "oneOf"
-canonical_url: "https://graphql-markdown.dev/docs/types/directives/one-of"
+canonical_url: "https://graphql-markdown.dev/demo-docus/docs/types/directives/one-of"
 ---
 # oneOf
 
@@ -15,4 +15,4 @@ directive @oneOf on INPUT_OBJECT
 
 ## Sitemap
 
-See the full [sitemap](https://graphql-markdown.dev/sitemap.md) for all pages.
+See the full [sitemap](https://graphql-markdown.dev/demo-docus/sitemap.md) for all pages.

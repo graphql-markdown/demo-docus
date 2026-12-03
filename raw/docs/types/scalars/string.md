@@ -1,6 +1,6 @@
 ---
 title: "String"
-canonical_url: "https://graphql-markdown.dev/docs/types/scalars/string"
+canonical_url: "https://graphql-markdown.dev/demo-docus/docs/types/scalars/string"
 ---
 # String
 
@@ -12,7 +12,7 @@ scalar String
 
 ### Member Of
 
-[`createFolder`](https://graphql-markdown.dev/docs/operations/mutations/create-folder)  <badge color="neutral" size="sm" variant="subtle">
+[`createFolder`](https://graphql-markdown.dev/demo-docus/docs/operations/mutations/create-folder)  <badge color="neutral" size="sm" variant="subtle">
 
 mutation
 
@@ -24,7 +24,7 @@ mutation
 
 </span>
 
-[`CreateProjectInput`](https://graphql-markdown.dev/docs/types/inputs/create-project-input)  <badge color="neutral" size="sm" variant="subtle">
+[`CreateProjectInput`](https://graphql-markdown.dev/demo-docus/docs/types/inputs/create-project-input)  <badge color="neutral" size="sm" variant="subtle">
 
 input
 
@@ -36,7 +36,7 @@ input
 
 </span>
 
-[`deprecated`](https://graphql-markdown.dev/docs/types/directives/deprecated)  <badge color="neutral" size="sm" variant="subtle">
+[`deprecated`](https://graphql-markdown.dev/demo-docus/docs/types/directives/deprecated)  <badge color="neutral" size="sm" variant="subtle">
 
 directive
 
@@ -48,7 +48,7 @@ directive
 
 </span>
 
-[`deprecatedType`](https://graphql-markdown.dev/docs/types/directives/deprecated-type)  <badge color="neutral" size="sm" variant="subtle">
+[`deprecatedType`](https://graphql-markdown.dev/demo-docus/docs/types/directives/deprecated-type)  <badge color="neutral" size="sm" variant="subtle">
 
 directive
 
@@ -60,7 +60,7 @@ directive
 
 </span>
 
-[`example`](https://graphql-markdown.dev/docs/types/directives/example)  <badge color="neutral" size="sm" variant="subtle">
+[`example`](https://graphql-markdown.dev/demo-docus/docs/types/directives/example)  <badge color="neutral" size="sm" variant="subtle">
 
 directive
 
@@ -72,7 +72,7 @@ directive
 
 </span>
 
-[`exampleResponse`](https://graphql-markdown.dev/docs/types/directives/example-response)  <badge color="neutral" size="sm" variant="subtle">
+[`exampleResponse`](https://graphql-markdown.dev/demo-docus/docs/types/directives/example-response)  <badge color="neutral" size="sm" variant="subtle">
 
 directive
 
@@ -84,7 +84,7 @@ directive
 
 </span>
 
-[`exampleVariables`](https://graphql-markdown.dev/docs/types/directives/example-variables)  <badge color="neutral" size="sm" variant="subtle">
+[`exampleVariables`](https://graphql-markdown.dev/demo-docus/docs/types/directives/example-variables)  <badge color="neutral" size="sm" variant="subtle">
 
 directive
 
@@ -96,7 +96,7 @@ directive
 
 </span>
 
-[`Folder`](https://graphql-markdown.dev/docs/types/objects/folder)  <badge color="neutral" size="sm" variant="subtle">
+[`Folder`](https://graphql-markdown.dev/demo-docus/docs/types/objects/folder)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -108,7 +108,7 @@ object
 
 </span>
 
-[`LegacyProject`](https://graphql-markdown.dev/docs/types/objects/legacy-project)  <badge color="neutral" size="sm" variant="subtle">
+[`LegacyProject`](https://graphql-markdown.dev/demo-docus/docs/types/objects/legacy-project)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -120,7 +120,7 @@ object
 
 </span>
 
-[`Project`](https://graphql-markdown.dev/docs/types/objects/project)  <badge color="neutral" size="sm" variant="subtle">
+[`Project`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -132,7 +132,7 @@ object
 
 </span>
 
-[`search`](https://graphql-markdown.dev/docs/operations/queries/search)  <badge color="neutral" size="sm" variant="subtle">
+[`search`](https://graphql-markdown.dev/demo-docus/docs/operations/queries/search)  <badge color="neutral" size="sm" variant="subtle">
 
 query
 
@@ -144,7 +144,7 @@ query
 
 </span>
 
-[`specifiedBy`](https://graphql-markdown.dev/docs/types/directives/specified-by)  <badge color="neutral" size="sm" variant="subtle">
+[`specifiedBy`](https://graphql-markdown.dev/demo-docus/docs/types/directives/specified-by)  <badge color="neutral" size="sm" variant="subtle">
 
 directive
 
@@ -156,7 +156,7 @@ directive
 
 </span>
 
-[`User`](https://graphql-markdown.dev/docs/types/objects/user)  <badge color="neutral" size="sm" variant="subtle">
+[`User`](https://graphql-markdown.dev/demo-docus/docs/types/objects/user)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -169,4 +169,4 @@ object
 
 ## Sitemap
 
-See the full [sitemap](https://graphql-markdown.dev/sitemap.md) for all pages.
+See the full [sitemap](https://graphql-markdown.dev/demo-docus/sitemap.md) for all pages.

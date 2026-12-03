@@ -1,6 +1,6 @@
 ---
 title: "archiveProject"
-canonical_url: "https://graphql-markdown.dev/docs/operations/mutations/archive-project"
+canonical_url: "https://graphql-markdown.dev/demo-docus/docs/operations/mutations/archive-project"
 ---
 # archiveProject
 
@@ -14,13 +14,13 @@ archiveProject(
 
 ### Arguments
 
-#### `archiveProject`.`id`<span className="gqlmd-mdx-bullet">●</span>[`ID!`](https://graphql-markdown.dev/docs/types/scalars/id) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `archiveProject`.`id`<span className="gqlmd-mdx-bullet">●</span>[`ID!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/id) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The unique identifier of the project to archive.
 
 ### Type
 
-#### [`Project`](https://graphql-markdown.dev/docs/types/objects/project) <badge color="neutral" size="sm" variant="subtle">object</badge>
+#### [`Project`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project) <badge color="neutral" size="sm" variant="subtle">object</badge>
 
 A unit of work tracked in the workspace.
 
@@ -42,4 +42,4 @@ mutation ArchiveProject($id: ID!) {
 
 ## Sitemap
 
-See the full [sitemap](https://graphql-markdown.dev/sitemap.md) for all pages.
+See the full [sitemap](https://graphql-markdown.dev/demo-docus/sitemap.md) for all pages.

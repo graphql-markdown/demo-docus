@@ -1,7 +1,7 @@
 ---
 title: "Schema Documentation"
 description: "GraphQL schema reference generated with GraphQL-Markdown."
-canonical_url: "https://graphql-markdown.dev/docs"
+canonical_url: "https://graphql-markdown.dev/demo-docus/docs"
 ---
 # Schema Documentation
 
@@ -17,4 +17,4 @@ Use the docs in the sidebar to find out how to use the schema:
 
 ## Sitemap
 
-See the full [sitemap](https://graphql-markdown.dev/sitemap.md) for all pages.
+See the full [sitemap](https://graphql-markdown.dev/demo-docus/sitemap.md) for all pages.

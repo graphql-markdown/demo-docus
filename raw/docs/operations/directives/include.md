@@ -1,6 +1,6 @@
 ---
 title: "include"
-canonical_url: "https://graphql-markdown.dev/docs/operations/directives/include"
+canonical_url: "https://graphql-markdown.dev/demo-docus/docs/operations/directives/include"
 ---
 # include
 
@@ -17,7 +17,7 @@ directive @include(
 
 ### Arguments
 
-#### `include`.`if`<span className="gqlmd-mdx-bullet">●</span>[`Boolean!`](https://graphql-markdown.dev/docs/types/scalars/boolean) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `include`.`if`<span className="gqlmd-mdx-bullet">●</span>[`Boolean!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/boolean) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 Included when true.
 
@@ -26,4 +26,4 @@ Included when true.
 
 ## Sitemap
 
-See the full [sitemap](https://graphql-markdown.dev/sitemap.md) for all pages.
+See the full [sitemap](https://graphql-markdown.dev/demo-docus/sitemap.md) for all pages.

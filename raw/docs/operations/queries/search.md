@@ -1,6 +1,6 @@
 ---
 title: "search"
-canonical_url: "https://graphql-markdown.dev/docs/operations/queries/search"
+canonical_url: "https://graphql-markdown.dev/demo-docus/docs/operations/queries/search"
 ---
 # search
 
@@ -14,13 +14,13 @@ search(
 
 ### Arguments
 
-#### `search`.`query`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `search`.`query`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 Text matched against folder, project, and user names.
 
 ### Type
 
-#### [`SearchResult`](https://graphql-markdown.dev/docs/types/unions/search-result) <badge color="neutral" size="sm" variant="subtle">union</badge>
+#### [`SearchResult`](https://graphql-markdown.dev/demo-docus/docs/types/unions/search-result) <badge color="neutral" size="sm" variant="subtle">union</badge>
 
 A result returned from global workspace search.
 
@@ -53,4 +53,4 @@ query SearchWorkspace($query: String!) {
 
 ## Sitemap
 
-See the full [sitemap](https://graphql-markdown.dev/sitemap.md) for all pages.
+See the full [sitemap](https://graphql-markdown.dev/demo-docus/sitemap.md) for all pages.

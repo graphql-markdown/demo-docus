@@ -1,6 +1,6 @@
 ---
 title: "Node"
-canonical_url: "https://graphql-markdown.dev/docs/types/interfaces/node"
+canonical_url: "https://graphql-markdown.dev/demo-docus/docs/types/interfaces/node"
 ---
 # Node
 
@@ -14,7 +14,7 @@ interface Node {
 
 ### Fields
 
-#### `Node`.`id`<span className="gqlmd-mdx-bullet">●</span>[`ID!`](https://graphql-markdown.dev/docs/types/scalars/id) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `Node`.`id`<span className="gqlmd-mdx-bullet">●</span>[`ID!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/id) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The globally unique identifier for this resource.
 
@@ -26,7 +26,7 @@ The globally unique identifier for this resource.
 
 ### Implemented By
 
-[`Folder`](https://graphql-markdown.dev/docs/types/objects/folder)  <badge color="neutral" size="sm" variant="subtle">
+[`Folder`](https://graphql-markdown.dev/demo-docus/docs/types/objects/folder)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -38,7 +38,7 @@ object
 
 </span>
 
-[`Project`](https://graphql-markdown.dev/docs/types/objects/project)  <badge color="neutral" size="sm" variant="subtle">
+[`Project`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -50,7 +50,7 @@ object
 
 </span>
 
-[`User`](https://graphql-markdown.dev/docs/types/objects/user)  <badge color="neutral" size="sm" variant="subtle">
+[`User`](https://graphql-markdown.dev/demo-docus/docs/types/objects/user)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -63,4 +63,4 @@ object
 
 ## Sitemap
 
-See the full [sitemap](https://graphql-markdown.dev/sitemap.md) for all pages.
+See the full [sitemap](https://graphql-markdown.dev/demo-docus/sitemap.md) for all pages.

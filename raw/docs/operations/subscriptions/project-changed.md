@@ -1,6 +1,6 @@
 ---
 title: "projectChanged"
-canonical_url: "https://graphql-markdown.dev/docs/operations/subscriptions/project-changed"
+canonical_url: "https://graphql-markdown.dev/demo-docus/docs/operations/subscriptions/project-changed"
 ---
 # projectChanged
 
@@ -15,17 +15,17 @@ projectChanged(
 
 ### Arguments
 
-#### `projectChanged`.`projectId`<span className="gqlmd-mdx-bullet">●</span>[`ID`](https://graphql-markdown.dev/docs/types/scalars/id) <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `projectChanged`.`projectId`<span className="gqlmd-mdx-bullet">●</span>[`ID`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/id) <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 Limit events to a single project.
 
-#### `projectChanged`.`types`<span className="gqlmd-mdx-bullet">●</span>[`[ProjectEventType!]`](https://graphql-markdown.dev/docs/types/enums/project-event-type) <badge color="neutral" size="sm" variant="subtle">list</badge> <badge color="neutral" size="sm" variant="subtle">enum</badge>
+#### `projectChanged`.`types`<span className="gqlmd-mdx-bullet">●</span>[`[ProjectEventType!]`](https://graphql-markdown.dev/demo-docus/docs/types/enums/project-event-type) <badge color="neutral" size="sm" variant="subtle">list</badge> <badge color="neutral" size="sm" variant="subtle">enum</badge>
 
 Limit events to these change kinds.
 
 ### Type
 
-#### [`ProjectEvent`](https://graphql-markdown.dev/docs/types/objects/project-event) <badge color="neutral" size="sm" variant="subtle">object</badge>
+#### [`ProjectEvent`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project-event) <badge color="neutral" size="sm" variant="subtle">object</badge>
 
 A change delivered to subscribers watching a project.
 
@@ -53,4 +53,4 @@ subscription WatchProject($projectId: ID, $types: [ProjectEventType!]) {
 
 ## Sitemap
 
-See the full [sitemap](https://graphql-markdown.dev/sitemap.md) for all pages.
+See the full [sitemap](https://graphql-markdown.dev/demo-docus/sitemap.md) for all pages.

@@ -1,6 +1,6 @@
 ---
 title: "User"
-canonical_url: "https://graphql-markdown.dev/docs/types/objects/user"
+canonical_url: "https://graphql-markdown.dev/demo-docus/docs/types/objects/user"
 ---
 # User
 
@@ -17,25 +17,25 @@ type User implements Node {
 
 ### Fields
 
-#### `User`.`id`<span className="gqlmd-mdx-bullet">●</span>[`ID!`](https://graphql-markdown.dev/docs/types/scalars/id) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `User`.`id`<span className="gqlmd-mdx-bullet">●</span>[`ID!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/id) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The unique identifier of the user.
 
-#### `User`.`name`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `User`.`name`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The user's display name.
 
-#### `User`.`email`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `User`.`email`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The user's primary email address.
 
-#### `User`.`role`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `User`.`role`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The user's role in the workspace.
 
 ### Interfaces
 
-#### [`Node`](https://graphql-markdown.dev/docs/types/interfaces/node) <badge color="neutral" size="sm" variant="subtle">interface</badge>
+#### [`Node`](https://graphql-markdown.dev/demo-docus/docs/types/interfaces/node) <badge color="neutral" size="sm" variant="subtle">interface</badge>
 
 A globally unique entity identifier.
 
@@ -52,7 +52,7 @@ A globally unique entity identifier.
 
 ### Member Of
 
-[`Project`](https://graphql-markdown.dev/docs/types/objects/project)  <badge color="neutral" size="sm" variant="subtle">
+[`Project`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -64,7 +64,7 @@ object
 
 </span>
 
-[`ProjectEvent`](https://graphql-markdown.dev/docs/types/objects/project-event)  <badge color="neutral" size="sm" variant="subtle">
+[`ProjectEvent`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project-event)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -74,7 +74,7 @@ object
 
 ### Implemented By
 
-[`SearchResult`](https://graphql-markdown.dev/docs/types/unions/search-result)  <badge color="neutral" size="sm" variant="subtle">
+[`SearchResult`](https://graphql-markdown.dev/demo-docus/docs/types/unions/search-result)  <badge color="neutral" size="sm" variant="subtle">
 
 union
 
@@ -87,4 +87,4 @@ union
 
 ## Sitemap
 
-See the full [sitemap](https://graphql-markdown.dev/sitemap.md) for all pages.
+See the full [sitemap](https://graphql-markdown.dev/demo-docus/sitemap.md) for all pages.

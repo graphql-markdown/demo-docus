@@ -1,6 +1,6 @@
 ---
 title: "folderCreated"
-canonical_url: "https://graphql-markdown.dev/docs/operations/subscriptions/folder-created"
+canonical_url: "https://graphql-markdown.dev/demo-docus/docs/operations/subscriptions/folder-created"
 ---
 # folderCreated
 
@@ -14,13 +14,13 @@ folderCreated(
 
 ### Arguments
 
-#### `folderCreated`.`parentId`<span className="gqlmd-mdx-bullet">●</span>[`ID`](https://graphql-markdown.dev/docs/types/scalars/id) <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `folderCreated`.`parentId`<span className="gqlmd-mdx-bullet">●</span>[`ID`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/id) <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 Limit events to folders created under this parent.
 
 ### Type
 
-#### [`Folder`](https://graphql-markdown.dev/docs/types/objects/folder) <badge color="neutral" size="sm" variant="subtle">object</badge>
+#### [`Folder`](https://graphql-markdown.dev/demo-docus/docs/types/objects/folder) <badge color="neutral" size="sm" variant="subtle">object</badge>
 
 A virtual folder used to organize workspace resources.
 
@@ -42,4 +42,4 @@ subscription WatchFolders($parentId: ID) {
 
 ## Sitemap
 
-See the full [sitemap](https://graphql-markdown.dev/sitemap.md) for all pages.
+See the full [sitemap](https://graphql-markdown.dev/demo-docus/sitemap.md) for all pages.

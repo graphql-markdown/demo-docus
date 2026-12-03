@@ -1,6 +1,6 @@
 ---
 title: "Folder"
-canonical_url: "https://graphql-markdown.dev/docs/types/objects/folder"
+canonical_url: "https://graphql-markdown.dev/demo-docus/docs/types/objects/folder"
 ---
 # Folder
 
@@ -17,25 +17,25 @@ type Folder implements Node {
 
 ### Fields
 
-#### `Folder`.`id`<span className="gqlmd-mdx-bullet">●</span>[`ID!`](https://graphql-markdown.dev/docs/types/scalars/id) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `Folder`.`id`<span className="gqlmd-mdx-bullet">●</span>[`ID!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/id) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The unique identifier of the folder.
 
-#### `Folder`.`name`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `Folder`.`name`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The human-readable folder name.
 
-#### `Folder`.`parent`<span className="gqlmd-mdx-bullet">●</span>[`String`](https://graphql-markdown.dev/docs/types/scalars/string) <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `Folder`.`parent`<span className="gqlmd-mdx-bullet">●</span>[`String`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/string) <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The identifier of the parent folder, when nested.
 
-#### `Folder`.`createdAt`<span className="gqlmd-mdx-bullet">●</span>[`DateTime!`](https://graphql-markdown.dev/docs/types/scalars/date-time) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `Folder`.`createdAt`<span className="gqlmd-mdx-bullet">●</span>[`DateTime!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/date-time) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 When the folder was created.
 
 ### Interfaces
 
-#### [`Node`](https://graphql-markdown.dev/docs/types/interfaces/node) <badge color="neutral" size="sm" variant="subtle">interface</badge>
+#### [`Node`](https://graphql-markdown.dev/demo-docus/docs/types/interfaces/node) <badge color="neutral" size="sm" variant="subtle">interface</badge>
 
 A globally unique entity identifier.
 
@@ -52,7 +52,7 @@ A globally unique entity identifier.
 
 ### Returned By
 
-[`createFolder`](https://graphql-markdown.dev/docs/operations/mutations/create-folder)  <badge color="neutral" size="sm" variant="subtle">
+[`createFolder`](https://graphql-markdown.dev/demo-docus/docs/operations/mutations/create-folder)  <badge color="neutral" size="sm" variant="subtle">
 
 mutation
 
@@ -64,7 +64,7 @@ mutation
 
 </span>
 
-[`folder`](https://graphql-markdown.dev/docs/operations/queries/folder)  <badge color="neutral" size="sm" variant="subtle">
+[`folder`](https://graphql-markdown.dev/demo-docus/docs/operations/queries/folder)  <badge color="neutral" size="sm" variant="subtle">
 
 query
 
@@ -76,7 +76,7 @@ query
 
 </span>
 
-[`folderCreated`](https://graphql-markdown.dev/docs/operations/subscriptions/folder-created)  <badge color="neutral" size="sm" variant="subtle">
+[`folderCreated`](https://graphql-markdown.dev/demo-docus/docs/operations/subscriptions/folder-created)  <badge color="neutral" size="sm" variant="subtle">
 
 subscription
 
@@ -88,7 +88,7 @@ subscription
 
 </span>
 
-[`folders`](https://graphql-markdown.dev/docs/operations/queries/folders)  <badge color="neutral" size="sm" variant="subtle">
+[`folders`](https://graphql-markdown.dev/demo-docus/docs/operations/queries/folders)  <badge color="neutral" size="sm" variant="subtle">
 
 query
 
@@ -98,7 +98,7 @@ query
 
 ### Member Of
 
-[`Project`](https://graphql-markdown.dev/docs/types/objects/project)  <badge color="neutral" size="sm" variant="subtle">
+[`Project`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -108,7 +108,7 @@ object
 
 ### Implemented By
 
-[`SearchResult`](https://graphql-markdown.dev/docs/types/unions/search-result)  <badge color="neutral" size="sm" variant="subtle">
+[`SearchResult`](https://graphql-markdown.dev/demo-docus/docs/types/unions/search-result)  <badge color="neutral" size="sm" variant="subtle">
 
 union
 
@@ -121,4 +121,4 @@ union
 
 ## Sitemap
 
-See the full [sitemap](https://graphql-markdown.dev/sitemap.md) for all pages.
+See the full [sitemap](https://graphql-markdown.dev/demo-docus/sitemap.md) for all pages.

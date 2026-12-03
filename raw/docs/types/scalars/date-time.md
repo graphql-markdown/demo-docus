@@ -1,6 +1,6 @@
 ---
 title: "DateTime"
-canonical_url: "https://graphql-markdown.dev/docs/types/scalars/date-time"
+canonical_url: "https://graphql-markdown.dev/demo-docus/docs/types/scalars/date-time"
 ---
 # DateTime
 
@@ -12,7 +12,7 @@ scalar DateTime
 
 ### Member Of
 
-[`Folder`](https://graphql-markdown.dev/docs/types/objects/folder)  <badge color="neutral" size="sm" variant="subtle">
+[`Folder`](https://graphql-markdown.dev/demo-docus/docs/types/objects/folder)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -24,7 +24,7 @@ object
 
 </span>
 
-[`Project`](https://graphql-markdown.dev/docs/types/objects/project)  <badge color="neutral" size="sm" variant="subtle">
+[`Project`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -36,7 +36,7 @@ object
 
 </span>
 
-[`ProjectEvent`](https://graphql-markdown.dev/docs/types/objects/project-event)  <badge color="neutral" size="sm" variant="subtle">
+[`ProjectEvent`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project-event)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -49,4 +49,4 @@ object
 
 ## Sitemap
 
-See the full [sitemap](https://graphql-markdown.dev/sitemap.md) for all pages.
+See the full [sitemap](https://graphql-markdown.dev/demo-docus/sitemap.md) for all pages.

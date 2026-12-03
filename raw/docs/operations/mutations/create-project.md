@@ -1,6 +1,6 @@
 ---
 title: "createProject"
-canonical_url: "https://graphql-markdown.dev/docs/operations/mutations/create-project"
+canonical_url: "https://graphql-markdown.dev/demo-docus/docs/operations/mutations/create-project"
 ---
 # createProject
 
@@ -14,13 +14,13 @@ createProject(
 
 ### Arguments
 
-#### `createProject`.`input`<span className="gqlmd-mdx-bullet">●</span>[`CreateProjectInput!`](https://graphql-markdown.dev/docs/types/inputs/create-project-input) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">input</badge>
+#### `createProject`.`input`<span className="gqlmd-mdx-bullet">●</span>[`CreateProjectInput!`](https://graphql-markdown.dev/demo-docus/docs/types/inputs/create-project-input) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">input</badge>
 
 The project attributes to create.
 
 ### Type
 
-#### [`Project`](https://graphql-markdown.dev/docs/types/objects/project) <badge color="neutral" size="sm" variant="subtle">object</badge>
+#### [`Project`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project) <badge color="neutral" size="sm" variant="subtle">object</badge>
 
 A unit of work tracked in the workspace.
 
@@ -45,4 +45,4 @@ mutation CreateProject($input: CreateProjectInput!) {
 
 ## Sitemap
 
-See the full [sitemap](https://graphql-markdown.dev/sitemap.md) for all pages.
+See the full [sitemap](https://graphql-markdown.dev/demo-docus/sitemap.md) for all pages.

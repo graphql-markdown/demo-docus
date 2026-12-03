@@ -1,6 +1,6 @@
 ---
 title: "skip"
-canonical_url: "https://graphql-markdown.dev/docs/operations/directives/skip"
+canonical_url: "https://graphql-markdown.dev/demo-docus/docs/operations/directives/skip"
 ---
 # skip
 
@@ -17,7 +17,7 @@ directive @skip(
 
 ### Arguments
 
-#### `skip`.`if`<span className="gqlmd-mdx-bullet">●</span>[`Boolean!`](https://graphql-markdown.dev/docs/types/scalars/boolean) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `skip`.`if`<span className="gqlmd-mdx-bullet">●</span>[`Boolean!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/boolean) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 Skipped when true.
 
@@ -26,4 +26,4 @@ Skipped when true.
 
 ## Sitemap
 
-See the full [sitemap](https://graphql-markdown.dev/sitemap.md) for all pages.
+See the full [sitemap](https://graphql-markdown.dev/demo-docus/sitemap.md) for all pages.

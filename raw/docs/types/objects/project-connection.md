@@ -1,6 +1,6 @@
 ---
 title: "ProjectConnection"
-canonical_url: "https://graphql-markdown.dev/docs/types/objects/project-connection"
+canonical_url: "https://graphql-markdown.dev/demo-docus/docs/types/objects/project-connection"
 ---
 # ProjectConnection
 
@@ -15,11 +15,11 @@ type ProjectConnection {
 
 ### Fields
 
-#### `ProjectConnection`.`nodes`<span className="gqlmd-mdx-bullet">●</span>[`[Project!]!`](https://graphql-markdown.dev/docs/types/objects/project) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">object</badge>
+#### `ProjectConnection`.`nodes`<span className="gqlmd-mdx-bullet">●</span>[`[Project!]!`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">object</badge>
 
 Projects in the current result page.
 
-#### `ProjectConnection`.`totalCount`<span className="gqlmd-mdx-bullet">●</span>[`Int!`](https://graphql-markdown.dev/docs/types/scalars/int) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `ProjectConnection`.`totalCount`<span className="gqlmd-mdx-bullet">●</span>[`Int!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/int) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The total number of projects matching the query.
 
@@ -44,7 +44,7 @@ The total number of projects matching the query.
 
 ### Returned By
 
-[`projects`](https://graphql-markdown.dev/docs/operations/queries/projects)  <badge color="neutral" size="sm" variant="subtle">
+[`projects`](https://graphql-markdown.dev/demo-docus/docs/operations/queries/projects)  <badge color="neutral" size="sm" variant="subtle">
 
 query
 
@@ -57,4 +57,4 @@ query
 
 ## Sitemap
 
-See the full [sitemap](https://graphql-markdown.dev/sitemap.md) for all pages.
+See the full [sitemap](https://graphql-markdown.dev/demo-docus/sitemap.md) for all pages.

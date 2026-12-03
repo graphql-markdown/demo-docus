@@ -1,6 +1,6 @@
 ---
 title: "deprecated"
-canonical_url: "https://graphql-markdown.dev/docs/types/directives/deprecated"
+canonical_url: "https://graphql-markdown.dev/demo-docus/docs/types/directives/deprecated"
 ---
 # deprecated
 
@@ -19,7 +19,7 @@ directive @deprecated(
 
 ### Arguments
 
-#### `deprecated`.`reason`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `deprecated`.`reason`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 Explains why this element was deprecated, usually also including a suggestion for how to access supported similar data. Formatted using the Markdown syntax, as specified by [CommonMark](https://commonmark.org/).
 
@@ -28,4 +28,4 @@ Explains why this element was deprecated, usually also including a suggestion fo
 
 ## Sitemap
 
-See the full [sitemap](https://graphql-markdown.dev/sitemap.md) for all pages.
+See the full [sitemap](https://graphql-markdown.dev/demo-docus/sitemap.md) for all pages.

@@ -1,6 +1,6 @@
 ---
 title: "Boolean"
-canonical_url: "https://graphql-markdown.dev/docs/types/scalars/boolean"
+canonical_url: "https://graphql-markdown.dev/demo-docus/docs/types/scalars/boolean"
 ---
 # Boolean
 
@@ -12,7 +12,7 @@ scalar Boolean
 
 ### Member Of
 
-[`include`](https://graphql-markdown.dev/docs/operations/directives/include)  <badge color="neutral" size="sm" variant="subtle">
+[`include`](https://graphql-markdown.dev/demo-docus/docs/operations/directives/include)  <badge color="neutral" size="sm" variant="subtle">
 
 directive
 
@@ -24,7 +24,7 @@ directive
 
 </span>
 
-[`skip`](https://graphql-markdown.dev/docs/operations/directives/skip)  <badge color="neutral" size="sm" variant="subtle">
+[`skip`](https://graphql-markdown.dev/demo-docus/docs/operations/directives/skip)  <badge color="neutral" size="sm" variant="subtle">
 
 directive
 
@@ -37,4 +37,4 @@ directive
 
 ## Sitemap
 
-See the full [sitemap](https://graphql-markdown.dev/sitemap.md) for all pages.
+See the full [sitemap](https://graphql-markdown.dev/demo-docus/sitemap.md) for all pages.

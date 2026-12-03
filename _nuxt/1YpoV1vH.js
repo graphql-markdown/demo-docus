@@ -1,0 +1,1 @@
+import{Yn as e}from"#entry";import t from"./BY_YfokS.js";var n=e({name:`Deutsch (Österreich)`,code:`de-AT`,messages:t.messages});export{n as default};

@@ -1,6 +1,6 @@
 ---
 title: "ProjectStatus"
-canonical_url: "https://graphql-markdown.dev/docs/types/enums/project-status"
+canonical_url: "https://graphql-markdown.dev/demo-docus/docs/types/enums/project-status"
 ---
 # ProjectStatus
 
@@ -30,7 +30,7 @@ The project is retained for history and no longer active.
 
 ### Member Of
 
-[`CreateProjectInput`](https://graphql-markdown.dev/docs/types/inputs/create-project-input)  <badge color="neutral" size="sm" variant="subtle">
+[`CreateProjectInput`](https://graphql-markdown.dev/demo-docus/docs/types/inputs/create-project-input)  <badge color="neutral" size="sm" variant="subtle">
 
 input
 
@@ -42,7 +42,7 @@ input
 
 </span>
 
-[`Project`](https://graphql-markdown.dev/docs/types/objects/project)  <badge color="neutral" size="sm" variant="subtle">
+[`Project`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -54,7 +54,7 @@ object
 
 </span>
 
-[`projects`](https://graphql-markdown.dev/docs/operations/queries/projects)  <badge color="neutral" size="sm" variant="subtle">
+[`projects`](https://graphql-markdown.dev/demo-docus/docs/operations/queries/projects)  <badge color="neutral" size="sm" variant="subtle">
 
 query
 
@@ -67,4 +67,4 @@ query
 
 ## Sitemap
 
-See the full [sitemap](https://graphql-markdown.dev/sitemap.md) for all pages.
+See the full [sitemap](https://graphql-markdown.dev/demo-docus/sitemap.md) for all pages.

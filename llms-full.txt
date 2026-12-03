@@ -25,7 +25,7 @@ directive @include(
 
 ### Arguments
 
-#### `include`.`if`<span className="gqlmd-mdx-bullet">●</span>[`Boolean!`](https://graphql-markdown.dev/docs/types/scalars/boolean) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `include`.`if`<span className="gqlmd-mdx-bullet">●</span>[`Boolean!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/boolean) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 Included when true.
 
@@ -47,7 +47,7 @@ directive @skip(
 
 ### Arguments
 
-#### `skip`.`if`<span className="gqlmd-mdx-bullet">●</span>[`Boolean!`](https://graphql-markdown.dev/docs/types/scalars/boolean) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `skip`.`if`<span className="gqlmd-mdx-bullet">●</span>[`Boolean!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/boolean) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 Skipped when true.
 
@@ -66,13 +66,13 @@ archiveProject(
 
 ### Arguments
 
-#### `archiveProject`.`id`<span className="gqlmd-mdx-bullet">●</span>[`ID!`](https://graphql-markdown.dev/docs/types/scalars/id) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `archiveProject`.`id`<span className="gqlmd-mdx-bullet">●</span>[`ID!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/id) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The unique identifier of the project to archive.
 
 ### Type
 
-#### [`Project`](https://graphql-markdown.dev/docs/types/objects/project) <badge color="neutral" size="sm" variant="subtle">object</badge>
+#### [`Project`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project) <badge color="neutral" size="sm" variant="subtle">object</badge>
 
 A unit of work tracked in the workspace.
 
@@ -105,17 +105,17 @@ createFolder(
 
 ### Arguments
 
-#### `createFolder`.`name`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `createFolder`.`name`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The name of the new folder.
 
-#### `createFolder`.`parentId`<span className="gqlmd-mdx-bullet">●</span>[`ID`](https://graphql-markdown.dev/docs/types/scalars/id) <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `createFolder`.`parentId`<span className="gqlmd-mdx-bullet">●</span>[`ID`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/id) <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The optional parent folder identifier.
 
 ### Type
 
-#### [`Folder`](https://graphql-markdown.dev/docs/types/objects/folder) <badge color="neutral" size="sm" variant="subtle">object</badge>
+#### [`Folder`](https://graphql-markdown.dev/demo-docus/docs/types/objects/folder) <badge color="neutral" size="sm" variant="subtle">object</badge>
 
 A virtual folder used to organize workspace resources.
 
@@ -145,13 +145,13 @@ createProject(
 
 ### Arguments
 
-#### `createProject`.`input`<span className="gqlmd-mdx-bullet">●</span>[`CreateProjectInput!`](https://graphql-markdown.dev/docs/types/inputs/create-project-input) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">input</badge>
+#### `createProject`.`input`<span className="gqlmd-mdx-bullet">●</span>[`CreateProjectInput!`](https://graphql-markdown.dev/demo-docus/docs/types/inputs/create-project-input) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">input</badge>
 
 The project attributes to create.
 
 ### Type
 
-#### [`Project`](https://graphql-markdown.dev/docs/types/objects/project) <badge color="neutral" size="sm" variant="subtle">object</badge>
+#### [`Project`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project) <badge color="neutral" size="sm" variant="subtle">object</badge>
 
 A unit of work tracked in the workspace.
 
@@ -186,13 +186,13 @@ folder(
 
 ### Arguments
 
-#### `folder`.`id`<span className="gqlmd-mdx-bullet">●</span>[`ID!`](https://graphql-markdown.dev/docs/types/scalars/id) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `folder`.`id`<span className="gqlmd-mdx-bullet">●</span>[`ID!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/id) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The unique identifier of the folder to retrieve.
 
 ### Type
 
-#### [`Folder`](https://graphql-markdown.dev/docs/types/objects/folder) <badge color="neutral" size="sm" variant="subtle">object</badge>
+#### [`Folder`](https://graphql-markdown.dev/demo-docus/docs/types/objects/folder) <badge color="neutral" size="sm" variant="subtle">object</badge>
 
 A virtual folder used to organize workspace resources.
 
@@ -225,17 +225,17 @@ folders(
 
 ### Arguments
 
-#### `folders`.`limit`<span className="gqlmd-mdx-bullet">●</span>[`Int`](https://graphql-markdown.dev/docs/types/scalars/int) <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `folders`.`limit`<span className="gqlmd-mdx-bullet">●</span>[`Int`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/int) <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 Maximum number of folders to return.
 
-#### `folders`.`offset`<span className="gqlmd-mdx-bullet">●</span>[`Int`](https://graphql-markdown.dev/docs/types/scalars/int) <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `folders`.`offset`<span className="gqlmd-mdx-bullet">●</span>[`Int`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/int) <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 Number of folders to skip before returning results.
 
 ### Type
 
-#### [`Folder`](https://graphql-markdown.dev/docs/types/objects/folder) <badge color="neutral" size="sm" variant="subtle">object</badge>
+#### [`Folder`](https://graphql-markdown.dev/demo-docus/docs/types/objects/folder) <badge color="neutral" size="sm" variant="subtle">object</badge>
 
 A virtual folder used to organize workspace resources.
 
@@ -268,17 +268,17 @@ projects(
 
 ### Arguments
 
-#### `projects`.`status`<span className="gqlmd-mdx-bullet">●</span>[`ProjectStatus`](https://graphql-markdown.dev/docs/types/enums/project-status) <badge color="neutral" size="sm" variant="subtle">enum</badge>
+#### `projects`.`status`<span className="gqlmd-mdx-bullet">●</span>[`ProjectStatus`](https://graphql-markdown.dev/demo-docus/docs/types/enums/project-status) <badge color="neutral" size="sm" variant="subtle">enum</badge>
 
 Limit results to projects in this lifecycle stage.
 
-#### `projects`.`limit`<span className="gqlmd-mdx-bullet">●</span>[`Int`](https://graphql-markdown.dev/docs/types/scalars/int) <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `projects`.`limit`<span className="gqlmd-mdx-bullet">●</span>[`Int`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/int) <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 Maximum number of projects to return. Defaults to 20.
 
 ### Type
 
-#### [`ProjectConnection`](https://graphql-markdown.dev/docs/types/objects/project-connection) <badge color="neutral" size="sm" variant="subtle">object</badge>
+#### [`ProjectConnection`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project-connection) <badge color="neutral" size="sm" variant="subtle">object</badge>
 
 A paginated project result set.
 
@@ -315,13 +315,13 @@ search(
 
 ### Arguments
 
-#### `search`.`query`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `search`.`query`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 Text matched against folder, project, and user names.
 
 ### Type
 
-#### [`SearchResult`](https://graphql-markdown.dev/docs/types/unions/search-result) <badge color="neutral" size="sm" variant="subtle">union</badge>
+#### [`SearchResult`](https://graphql-markdown.dev/demo-docus/docs/types/unions/search-result) <badge color="neutral" size="sm" variant="subtle">union</badge>
 
 A result returned from global workspace search.
 
@@ -364,13 +364,13 @@ folderCreated(
 
 ### Arguments
 
-#### `folderCreated`.`parentId`<span className="gqlmd-mdx-bullet">●</span>[`ID`](https://graphql-markdown.dev/docs/types/scalars/id) <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `folderCreated`.`parentId`<span className="gqlmd-mdx-bullet">●</span>[`ID`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/id) <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 Limit events to folders created under this parent.
 
 ### Type
 
-#### [`Folder`](https://graphql-markdown.dev/docs/types/objects/folder) <badge color="neutral" size="sm" variant="subtle">object</badge>
+#### [`Folder`](https://graphql-markdown.dev/demo-docus/docs/types/objects/folder) <badge color="neutral" size="sm" variant="subtle">object</badge>
 
 A virtual folder used to organize workspace resources.
 
@@ -403,17 +403,17 @@ projectChanged(
 
 ### Arguments
 
-#### `projectChanged`.`projectId`<span className="gqlmd-mdx-bullet">●</span>[`ID`](https://graphql-markdown.dev/docs/types/scalars/id) <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `projectChanged`.`projectId`<span className="gqlmd-mdx-bullet">●</span>[`ID`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/id) <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 Limit events to a single project.
 
-#### `projectChanged`.`types`<span className="gqlmd-mdx-bullet">●</span>[`[ProjectEventType!]`](https://graphql-markdown.dev/docs/types/enums/project-event-type) <badge color="neutral" size="sm" variant="subtle">list</badge> <badge color="neutral" size="sm" variant="subtle">enum</badge>
+#### `projectChanged`.`types`<span className="gqlmd-mdx-bullet">●</span>[`[ProjectEventType!]`](https://graphql-markdown.dev/demo-docus/docs/types/enums/project-event-type) <badge color="neutral" size="sm" variant="subtle">list</badge> <badge color="neutral" size="sm" variant="subtle">enum</badge>
 
 Limit events to these change kinds.
 
 ### Type
 
-#### [`ProjectEvent`](https://graphql-markdown.dev/docs/types/objects/project-event) <badge color="neutral" size="sm" variant="subtle">object</badge>
+#### [`ProjectEvent`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project-event) <badge color="neutral" size="sm" variant="subtle">object</badge>
 
 A change delivered to subscribers watching a project.
 
@@ -456,7 +456,7 @@ directive @deprecated(
 
 ### Arguments
 
-#### `deprecated`.`reason`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `deprecated`.`reason`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 Explains why this element was deprecated, usually also including a suggestion for how to access supported similar data. Formatted using the Markdown syntax, as specified by [CommonMark](https://commonmark.org/).
 
@@ -475,7 +475,7 @@ directive @deprecatedType(
 
 ### Arguments
 
-#### `deprecatedType`.`reason`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `deprecatedType`.`reason`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 [View as Markdown](https://graphql-markdown.dev/demo-docus/docs/types/directives/deprecated-type.md)
 
@@ -494,7 +494,7 @@ directive @example(
 
 ### Arguments
 
-#### `example`.`value`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `example`.`value`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 [View as Markdown](https://graphql-markdown.dev/demo-docus/docs/types/directives/example.md)
 
@@ -512,7 +512,7 @@ directive @exampleResponse(
 
 ### Arguments
 
-#### `exampleResponse`.`value`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `exampleResponse`.`value`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 [View as Markdown](https://graphql-markdown.dev/demo-docus/docs/types/directives/example-response.md)
 
@@ -530,7 +530,7 @@ directive @exampleVariables(
 
 ### Arguments
 
-#### `exampleVariables`.`value`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `exampleVariables`.`value`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 [View as Markdown](https://graphql-markdown.dev/demo-docus/docs/types/directives/example-variables.md)
 
@@ -558,7 +558,7 @@ directive @specifiedBy(
 
 ### Arguments
 
-#### `specifiedBy`.`url`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `specifiedBy`.`url`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The URL that specifies the behavior of this scalar.
 
@@ -593,7 +593,7 @@ The project was archived.
 
 ### Member Of
 
-[`projectChanged`](https://graphql-markdown.dev/docs/operations/subscriptions/project-changed)  <badge color="neutral" size="sm" variant="subtle">
+[`projectChanged`](https://graphql-markdown.dev/demo-docus/docs/operations/subscriptions/project-changed)  <badge color="neutral" size="sm" variant="subtle">
 
 subscription
 
@@ -605,7 +605,7 @@ subscription
 
 </span>
 
-[`ProjectEvent`](https://graphql-markdown.dev/docs/types/objects/project-event)  <badge color="neutral" size="sm" variant="subtle">
+[`ProjectEvent`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project-event)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -644,7 +644,7 @@ The project is retained for history and no longer active.
 
 ### Member Of
 
-[`CreateProjectInput`](https://graphql-markdown.dev/docs/types/inputs/create-project-input)  <badge color="neutral" size="sm" variant="subtle">
+[`CreateProjectInput`](https://graphql-markdown.dev/demo-docus/docs/types/inputs/create-project-input)  <badge color="neutral" size="sm" variant="subtle">
 
 input
 
@@ -656,7 +656,7 @@ input
 
 </span>
 
-[`Project`](https://graphql-markdown.dev/docs/types/objects/project)  <badge color="neutral" size="sm" variant="subtle">
+[`Project`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -668,7 +668,7 @@ object
 
 </span>
 
-[`projects`](https://graphql-markdown.dev/docs/operations/queries/projects)  <badge color="neutral" size="sm" variant="subtle">
+[`projects`](https://graphql-markdown.dev/demo-docus/docs/operations/queries/projects)  <badge color="neutral" size="sm" variant="subtle">
 
 query
 
@@ -694,19 +694,19 @@ input CreateProjectInput {
 
 ### Fields
 
-#### `CreateProjectInput`.`name`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `CreateProjectInput`.`name`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The name for the new project.
 
-#### `CreateProjectInput`.`ownerId`<span className="gqlmd-mdx-bullet">●</span>[`ID!`](https://graphql-markdown.dev/docs/types/scalars/id) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `CreateProjectInput`.`ownerId`<span className="gqlmd-mdx-bullet">●</span>[`ID!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/id) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The identifier of the user who will own the project.
 
-#### `CreateProjectInput`.`folderId`<span className="gqlmd-mdx-bullet">●</span>[`ID`](https://graphql-markdown.dev/docs/types/scalars/id) <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `CreateProjectInput`.`folderId`<span className="gqlmd-mdx-bullet">●</span>[`ID`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/id) <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The optional folder that will contain the project.
 
-#### `CreateProjectInput`.`status`<span className="gqlmd-mdx-bullet">●</span>[`ProjectStatus`](https://graphql-markdown.dev/docs/types/enums/project-status) <badge color="neutral" size="sm" variant="subtle">enum</badge>
+#### `CreateProjectInput`.`status`<span className="gqlmd-mdx-bullet">●</span>[`ProjectStatus`](https://graphql-markdown.dev/demo-docus/docs/types/enums/project-status) <badge color="neutral" size="sm" variant="subtle">enum</badge>
 
 The initial lifecycle stage for the project.
 
@@ -718,7 +718,7 @@ The initial lifecycle stage for the project.
 
 ### Member Of
 
-[`createProject`](https://graphql-markdown.dev/docs/operations/mutations/create-project)  <badge color="neutral" size="sm" variant="subtle">
+[`createProject`](https://graphql-markdown.dev/demo-docus/docs/operations/mutations/create-project)  <badge color="neutral" size="sm" variant="subtle">
 
 mutation
 
@@ -741,7 +741,7 @@ interface Node {
 
 ### Fields
 
-#### `Node`.`id`<span className="gqlmd-mdx-bullet">●</span>[`ID!`](https://graphql-markdown.dev/docs/types/scalars/id) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `Node`.`id`<span className="gqlmd-mdx-bullet">●</span>[`ID!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/id) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The globally unique identifier for this resource.
 
@@ -753,7 +753,7 @@ The globally unique identifier for this resource.
 
 ### Implemented By
 
-[`Folder`](https://graphql-markdown.dev/docs/types/objects/folder)  <badge color="neutral" size="sm" variant="subtle">
+[`Folder`](https://graphql-markdown.dev/demo-docus/docs/types/objects/folder)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -765,7 +765,7 @@ object
 
 </span>
 
-[`Project`](https://graphql-markdown.dev/docs/types/objects/project)  <badge color="neutral" size="sm" variant="subtle">
+[`Project`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -777,7 +777,7 @@ object
 
 </span>
 
-[`User`](https://graphql-markdown.dev/docs/types/objects/user)  <badge color="neutral" size="sm" variant="subtle">
+[`User`](https://graphql-markdown.dev/demo-docus/docs/types/objects/user)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -803,25 +803,25 @@ type Folder implements Node {
 
 ### Fields
 
-#### `Folder`.`id`<span className="gqlmd-mdx-bullet">●</span>[`ID!`](https://graphql-markdown.dev/docs/types/scalars/id) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `Folder`.`id`<span className="gqlmd-mdx-bullet">●</span>[`ID!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/id) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The unique identifier of the folder.
 
-#### `Folder`.`name`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `Folder`.`name`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The human-readable folder name.
 
-#### `Folder`.`parent`<span className="gqlmd-mdx-bullet">●</span>[`String`](https://graphql-markdown.dev/docs/types/scalars/string) <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `Folder`.`parent`<span className="gqlmd-mdx-bullet">●</span>[`String`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/string) <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The identifier of the parent folder, when nested.
 
-#### `Folder`.`createdAt`<span className="gqlmd-mdx-bullet">●</span>[`DateTime!`](https://graphql-markdown.dev/docs/types/scalars/date-time) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `Folder`.`createdAt`<span className="gqlmd-mdx-bullet">●</span>[`DateTime!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/date-time) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 When the folder was created.
 
 ### Interfaces
 
-#### [`Node`](https://graphql-markdown.dev/docs/types/interfaces/node) <badge color="neutral" size="sm" variant="subtle">interface</badge>
+#### [`Node`](https://graphql-markdown.dev/demo-docus/docs/types/interfaces/node) <badge color="neutral" size="sm" variant="subtle">interface</badge>
 
 A globally unique entity identifier.
 
@@ -838,7 +838,7 @@ A globally unique entity identifier.
 
 ### Returned By
 
-[`createFolder`](https://graphql-markdown.dev/docs/operations/mutations/create-folder)  <badge color="neutral" size="sm" variant="subtle">
+[`createFolder`](https://graphql-markdown.dev/demo-docus/docs/operations/mutations/create-folder)  <badge color="neutral" size="sm" variant="subtle">
 
 mutation
 
@@ -850,7 +850,7 @@ mutation
 
 </span>
 
-[`folder`](https://graphql-markdown.dev/docs/operations/queries/folder)  <badge color="neutral" size="sm" variant="subtle">
+[`folder`](https://graphql-markdown.dev/demo-docus/docs/operations/queries/folder)  <badge color="neutral" size="sm" variant="subtle">
 
 query
 
@@ -862,7 +862,7 @@ query
 
 </span>
 
-[`folderCreated`](https://graphql-markdown.dev/docs/operations/subscriptions/folder-created)  <badge color="neutral" size="sm" variant="subtle">
+[`folderCreated`](https://graphql-markdown.dev/demo-docus/docs/operations/subscriptions/folder-created)  <badge color="neutral" size="sm" variant="subtle">
 
 subscription
 
@@ -874,7 +874,7 @@ subscription
 
 </span>
 
-[`folders`](https://graphql-markdown.dev/docs/operations/queries/folders)  <badge color="neutral" size="sm" variant="subtle">
+[`folders`](https://graphql-markdown.dev/demo-docus/docs/operations/queries/folders)  <badge color="neutral" size="sm" variant="subtle">
 
 query
 
@@ -884,7 +884,7 @@ query
 
 ### Member Of
 
-[`Project`](https://graphql-markdown.dev/docs/types/objects/project)  <badge color="neutral" size="sm" variant="subtle">
+[`Project`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -894,7 +894,7 @@ object
 
 ### Implemented By
 
-[`SearchResult`](https://graphql-markdown.dev/docs/types/unions/search-result)  <badge color="neutral" size="sm" variant="subtle">
+[`SearchResult`](https://graphql-markdown.dev/demo-docus/docs/types/unions/search-result)  <badge color="neutral" size="sm" variant="subtle">
 
 union
 
@@ -918,7 +918,7 @@ Use Project instead for active workspace work.
 <accordion>
 <accordion-item icon="i-lucide-archive" label="Deprecated">
 
-Replaced by [`Project`](https://graphql-markdown.dev/docs/types/objects/project) to support ownership and lifecycle status.
+Replaced by [`Project`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project) to support ownership and lifecycle status.
 
 </accordion-item>
 </accordion>
@@ -932,11 +932,11 @@ type LegacyProject {
 
 ### Fields
 
-#### `LegacyProject`.`id`<span className="gqlmd-mdx-bullet">●</span>[`ID!`](https://graphql-markdown.dev/docs/types/scalars/id) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `LegacyProject`.`id`<span className="gqlmd-mdx-bullet">●</span>[`ID!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/id) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The unique identifier of the legacy project.
 
-#### `LegacyProject`.`name`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `LegacyProject`.`name`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The legacy project name.
 
@@ -967,36 +967,36 @@ type Project implements Node {
 
 ### Fields
 
-#### `Project`.`id`<span className="gqlmd-mdx-bullet">●</span>[`ID!`](https://graphql-markdown.dev/docs/types/scalars/id) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `Project`.`id`<span className="gqlmd-mdx-bullet">●</span>[`ID!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/id) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The unique identifier of the project.
 
-#### `Project`.`name`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `Project`.`name`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The project name shown to collaborators.
 
-#### `Project`.`status`<span className="gqlmd-mdx-bullet">●</span>[`ProjectStatus!`](https://graphql-markdown.dev/docs/types/enums/project-status) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">enum</badge>
+#### `Project`.`status`<span className="gqlmd-mdx-bullet">●</span>[`ProjectStatus!`](https://graphql-markdown.dev/demo-docus/docs/types/enums/project-status) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">enum</badge>
 
 The current lifecycle stage of the project.
 
-#### `Project`.`owner`<span className="gqlmd-mdx-bullet">●</span>[`User!`](https://graphql-markdown.dev/docs/types/objects/user) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">object</badge>
+#### `Project`.`owner`<span className="gqlmd-mdx-bullet">●</span>[`User!`](https://graphql-markdown.dev/demo-docus/docs/types/objects/user) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">object</badge>
 
 The user responsible for the project.
 
-#### `Project`.`folder`<span className="gqlmd-mdx-bullet">●</span>[`Folder`](https://graphql-markdown.dev/docs/types/objects/folder) <badge color="neutral" size="sm" variant="subtle">object</badge>
+#### `Project`.`folder`<span className="gqlmd-mdx-bullet">●</span>[`Folder`](https://graphql-markdown.dev/demo-docus/docs/types/objects/folder) <badge color="neutral" size="sm" variant="subtle">object</badge>
 
 The folder containing this project, when assigned.
 
-#### `Project`.`updatedAt`<span className="gqlmd-mdx-bullet">●</span>[`DateTime!`](https://graphql-markdown.dev/docs/types/scalars/date-time) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `Project`.`updatedAt`<span className="gqlmd-mdx-bullet">●</span>[`DateTime!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/date-time) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 When the project was last updated.
 
-#### `Project`.`state`<span className="gqlmd-mdx-bullet">●</span>[`String`](https://graphql-markdown.dev/docs/types/scalars/string) <badge color="warning" size="sm" variant="subtle">deprecated</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `Project`.`state`<span className="gqlmd-mdx-bullet">●</span>[`String`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/string) <badge color="warning" size="sm" variant="subtle">deprecated</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 <accordion>
 <accordion-item icon="i-lucide-archive" label="Deprecated">
 
-Replaced by the [`ProjectStatus`](https://graphql-markdown.dev/docs/types/enums/project-status) enum on status.
+Replaced by the [`ProjectStatus`](https://graphql-markdown.dev/demo-docus/docs/types/enums/project-status) enum on status.
 
 </accordion-item>
 </accordion>
@@ -1005,7 +1005,7 @@ The project's lifecycle stage.
 
 ### Interfaces
 
-#### [`Node`](https://graphql-markdown.dev/docs/types/interfaces/node) <badge color="neutral" size="sm" variant="subtle">interface</badge>
+#### [`Node`](https://graphql-markdown.dev/demo-docus/docs/types/interfaces/node) <badge color="neutral" size="sm" variant="subtle">interface</badge>
 
 A globally unique entity identifier.
 
@@ -1026,7 +1026,7 @@ A globally unique entity identifier.
 
 ### Returned By
 
-[`archiveProject`](https://graphql-markdown.dev/docs/operations/mutations/archive-project)  <badge color="neutral" size="sm" variant="subtle">
+[`archiveProject`](https://graphql-markdown.dev/demo-docus/docs/operations/mutations/archive-project)  <badge color="neutral" size="sm" variant="subtle">
 
 mutation
 
@@ -1038,7 +1038,7 @@ mutation
 
 </span>
 
-[`createProject`](https://graphql-markdown.dev/docs/operations/mutations/create-project)  <badge color="neutral" size="sm" variant="subtle">
+[`createProject`](https://graphql-markdown.dev/demo-docus/docs/operations/mutations/create-project)  <badge color="neutral" size="sm" variant="subtle">
 
 mutation
 
@@ -1048,7 +1048,7 @@ mutation
 
 ### Member Of
 
-[`ProjectConnection`](https://graphql-markdown.dev/docs/types/objects/project-connection)  <badge color="neutral" size="sm" variant="subtle">
+[`ProjectConnection`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project-connection)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -1060,7 +1060,7 @@ object
 
 </span>
 
-[`ProjectEvent`](https://graphql-markdown.dev/docs/types/objects/project-event)  <badge color="neutral" size="sm" variant="subtle">
+[`ProjectEvent`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project-event)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -1070,7 +1070,7 @@ object
 
 ### Implemented By
 
-[`SearchResult`](https://graphql-markdown.dev/docs/types/unions/search-result)  <badge color="neutral" size="sm" variant="subtle">
+[`SearchResult`](https://graphql-markdown.dev/demo-docus/docs/types/unions/search-result)  <badge color="neutral" size="sm" variant="subtle">
 
 union
 
@@ -1094,11 +1094,11 @@ type ProjectConnection {
 
 ### Fields
 
-#### `ProjectConnection`.`nodes`<span className="gqlmd-mdx-bullet">●</span>[`[Project!]!`](https://graphql-markdown.dev/docs/types/objects/project) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">object</badge>
+#### `ProjectConnection`.`nodes`<span className="gqlmd-mdx-bullet">●</span>[`[Project!]!`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">object</badge>
 
 Projects in the current result page.
 
-#### `ProjectConnection`.`totalCount`<span className="gqlmd-mdx-bullet">●</span>[`Int!`](https://graphql-markdown.dev/docs/types/scalars/int) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `ProjectConnection`.`totalCount`<span className="gqlmd-mdx-bullet">●</span>[`Int!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/int) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The total number of projects matching the query.
 
@@ -1123,7 +1123,7 @@ The total number of projects matching the query.
 
 ### Returned By
 
-[`projects`](https://graphql-markdown.dev/docs/operations/queries/projects)  <badge color="neutral" size="sm" variant="subtle">
+[`projects`](https://graphql-markdown.dev/demo-docus/docs/operations/queries/projects)  <badge color="neutral" size="sm" variant="subtle">
 
 query
 
@@ -1149,19 +1149,19 @@ type ProjectEvent {
 
 ### Fields
 
-#### `ProjectEvent`.`type`<span className="gqlmd-mdx-bullet">●</span>[`ProjectEventType!`](https://graphql-markdown.dev/docs/types/enums/project-event-type) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">enum</badge>
+#### `ProjectEvent`.`type`<span className="gqlmd-mdx-bullet">●</span>[`ProjectEventType!`](https://graphql-markdown.dev/demo-docus/docs/types/enums/project-event-type) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">enum</badge>
 
 The kind of change that occurred.
 
-#### `ProjectEvent`.`project`<span className="gqlmd-mdx-bullet">●</span>[`Project!`](https://graphql-markdown.dev/docs/types/objects/project) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">object</badge>
+#### `ProjectEvent`.`project`<span className="gqlmd-mdx-bullet">●</span>[`Project!`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">object</badge>
 
 The project in its state after the change.
 
-#### `ProjectEvent`.`actor`<span className="gqlmd-mdx-bullet">●</span>[`User`](https://graphql-markdown.dev/docs/types/objects/user) <badge color="neutral" size="sm" variant="subtle">object</badge>
+#### `ProjectEvent`.`actor`<span className="gqlmd-mdx-bullet">●</span>[`User`](https://graphql-markdown.dev/demo-docus/docs/types/objects/user) <badge color="neutral" size="sm" variant="subtle">object</badge>
 
 The user who triggered the change, when known.
 
-#### `ProjectEvent`.`occurredAt`<span className="gqlmd-mdx-bullet">●</span>[`DateTime!`](https://graphql-markdown.dev/docs/types/scalars/date-time) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `ProjectEvent`.`occurredAt`<span className="gqlmd-mdx-bullet">●</span>[`DateTime!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/date-time) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 When the change occurred.
 
@@ -1181,7 +1181,7 @@ When the change occurred.
 
 ### Returned By
 
-[`projectChanged`](https://graphql-markdown.dev/docs/operations/subscriptions/project-changed)  <badge color="neutral" size="sm" variant="subtle">
+[`projectChanged`](https://graphql-markdown.dev/demo-docus/docs/operations/subscriptions/project-changed)  <badge color="neutral" size="sm" variant="subtle">
 
 subscription
 
@@ -1207,25 +1207,25 @@ type User implements Node {
 
 ### Fields
 
-#### `User`.`id`<span className="gqlmd-mdx-bullet">●</span>[`ID!`](https://graphql-markdown.dev/docs/types/scalars/id) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `User`.`id`<span className="gqlmd-mdx-bullet">●</span>[`ID!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/id) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The unique identifier of the user.
 
-#### `User`.`name`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `User`.`name`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The user's display name.
 
-#### `User`.`email`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `User`.`email`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The user's primary email address.
 
-#### `User`.`role`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `User`.`role`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The user's role in the workspace.
 
 ### Interfaces
 
-#### [`Node`](https://graphql-markdown.dev/docs/types/interfaces/node) <badge color="neutral" size="sm" variant="subtle">interface</badge>
+#### [`Node`](https://graphql-markdown.dev/demo-docus/docs/types/interfaces/node) <badge color="neutral" size="sm" variant="subtle">interface</badge>
 
 A globally unique entity identifier.
 
@@ -1242,7 +1242,7 @@ A globally unique entity identifier.
 
 ### Member Of
 
-[`Project`](https://graphql-markdown.dev/docs/types/objects/project)  <badge color="neutral" size="sm" variant="subtle">
+[`Project`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -1254,7 +1254,7 @@ object
 
 </span>
 
-[`ProjectEvent`](https://graphql-markdown.dev/docs/types/objects/project-event)  <badge color="neutral" size="sm" variant="subtle">
+[`ProjectEvent`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project-event)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -1264,7 +1264,7 @@ object
 
 ### Implemented By
 
-[`SearchResult`](https://graphql-markdown.dev/docs/types/unions/search-result)  <badge color="neutral" size="sm" variant="subtle">
+[`SearchResult`](https://graphql-markdown.dev/demo-docus/docs/types/unions/search-result)  <badge color="neutral" size="sm" variant="subtle">
 
 union
 
@@ -1285,7 +1285,7 @@ scalar Boolean
 
 ### Member Of
 
-[`include`](https://graphql-markdown.dev/docs/operations/directives/include)  <badge color="neutral" size="sm" variant="subtle">
+[`include`](https://graphql-markdown.dev/demo-docus/docs/operations/directives/include)  <badge color="neutral" size="sm" variant="subtle">
 
 directive
 
@@ -1297,7 +1297,7 @@ directive
 
 </span>
 
-[`skip`](https://graphql-markdown.dev/docs/operations/directives/skip)  <badge color="neutral" size="sm" variant="subtle">
+[`skip`](https://graphql-markdown.dev/demo-docus/docs/operations/directives/skip)  <badge color="neutral" size="sm" variant="subtle">
 
 directive
 
@@ -1318,7 +1318,7 @@ scalar DateTime
 
 ### Member Of
 
-[`Folder`](https://graphql-markdown.dev/docs/types/objects/folder)  <badge color="neutral" size="sm" variant="subtle">
+[`Folder`](https://graphql-markdown.dev/demo-docus/docs/types/objects/folder)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -1330,7 +1330,7 @@ object
 
 </span>
 
-[`Project`](https://graphql-markdown.dev/docs/types/objects/project)  <badge color="neutral" size="sm" variant="subtle">
+[`Project`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -1342,7 +1342,7 @@ object
 
 </span>
 
-[`ProjectEvent`](https://graphql-markdown.dev/docs/types/objects/project-event)  <badge color="neutral" size="sm" variant="subtle">
+[`ProjectEvent`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project-event)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -1363,7 +1363,7 @@ scalar ID
 
 ### Member Of
 
-[`archiveProject`](https://graphql-markdown.dev/docs/operations/mutations/archive-project)  <badge color="neutral" size="sm" variant="subtle">
+[`archiveProject`](https://graphql-markdown.dev/demo-docus/docs/operations/mutations/archive-project)  <badge color="neutral" size="sm" variant="subtle">
 
 mutation
 
@@ -1375,7 +1375,7 @@ mutation
 
 </span>
 
-[`createFolder`](https://graphql-markdown.dev/docs/operations/mutations/create-folder)  <badge color="neutral" size="sm" variant="subtle">
+[`createFolder`](https://graphql-markdown.dev/demo-docus/docs/operations/mutations/create-folder)  <badge color="neutral" size="sm" variant="subtle">
 
 mutation
 
@@ -1387,7 +1387,7 @@ mutation
 
 </span>
 
-[`CreateProjectInput`](https://graphql-markdown.dev/docs/types/inputs/create-project-input)  <badge color="neutral" size="sm" variant="subtle">
+[`CreateProjectInput`](https://graphql-markdown.dev/demo-docus/docs/types/inputs/create-project-input)  <badge color="neutral" size="sm" variant="subtle">
 
 input
 
@@ -1399,7 +1399,7 @@ input
 
 </span>
 
-[`folder`](https://graphql-markdown.dev/docs/operations/queries/folder)  <badge color="neutral" size="sm" variant="subtle">
+[`folder`](https://graphql-markdown.dev/demo-docus/docs/operations/queries/folder)  <badge color="neutral" size="sm" variant="subtle">
 
 query
 
@@ -1411,7 +1411,7 @@ query
 
 </span>
 
-[`Folder`](https://graphql-markdown.dev/docs/types/objects/folder)  <badge color="neutral" size="sm" variant="subtle">
+[`Folder`](https://graphql-markdown.dev/demo-docus/docs/types/objects/folder)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -1423,7 +1423,7 @@ object
 
 </span>
 
-[`folderCreated`](https://graphql-markdown.dev/docs/operations/subscriptions/folder-created)  <badge color="neutral" size="sm" variant="subtle">
+[`folderCreated`](https://graphql-markdown.dev/demo-docus/docs/operations/subscriptions/folder-created)  <badge color="neutral" size="sm" variant="subtle">
 
 subscription
 
@@ -1435,7 +1435,7 @@ subscription
 
 </span>
 
-[`LegacyProject`](https://graphql-markdown.dev/docs/types/objects/legacy-project)  <badge color="neutral" size="sm" variant="subtle">
+[`LegacyProject`](https://graphql-markdown.dev/demo-docus/docs/types/objects/legacy-project)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -1447,7 +1447,7 @@ object
 
 </span>
 
-[`Node`](https://graphql-markdown.dev/docs/types/interfaces/node)  <badge color="neutral" size="sm" variant="subtle">
+[`Node`](https://graphql-markdown.dev/demo-docus/docs/types/interfaces/node)  <badge color="neutral" size="sm" variant="subtle">
 
 interface
 
@@ -1459,7 +1459,7 @@ interface
 
 </span>
 
-[`Project`](https://graphql-markdown.dev/docs/types/objects/project)  <badge color="neutral" size="sm" variant="subtle">
+[`Project`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -1471,7 +1471,7 @@ object
 
 </span>
 
-[`projectChanged`](https://graphql-markdown.dev/docs/operations/subscriptions/project-changed)  <badge color="neutral" size="sm" variant="subtle">
+[`projectChanged`](https://graphql-markdown.dev/demo-docus/docs/operations/subscriptions/project-changed)  <badge color="neutral" size="sm" variant="subtle">
 
 subscription
 
@@ -1483,7 +1483,7 @@ subscription
 
 </span>
 
-[`User`](https://graphql-markdown.dev/docs/types/objects/user)  <badge color="neutral" size="sm" variant="subtle">
+[`User`](https://graphql-markdown.dev/demo-docus/docs/types/objects/user)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -1504,7 +1504,7 @@ scalar Int
 
 ### Member Of
 
-[`folders`](https://graphql-markdown.dev/docs/operations/queries/folders)  <badge color="neutral" size="sm" variant="subtle">
+[`folders`](https://graphql-markdown.dev/demo-docus/docs/operations/queries/folders)  <badge color="neutral" size="sm" variant="subtle">
 
 query
 
@@ -1516,7 +1516,7 @@ query
 
 </span>
 
-[`ProjectConnection`](https://graphql-markdown.dev/docs/types/objects/project-connection)  <badge color="neutral" size="sm" variant="subtle">
+[`ProjectConnection`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project-connection)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -1528,7 +1528,7 @@ object
 
 </span>
 
-[`projects`](https://graphql-markdown.dev/docs/operations/queries/projects)  <badge color="neutral" size="sm" variant="subtle">
+[`projects`](https://graphql-markdown.dev/demo-docus/docs/operations/queries/projects)  <badge color="neutral" size="sm" variant="subtle">
 
 query
 
@@ -1549,7 +1549,7 @@ scalar String
 
 ### Member Of
 
-[`createFolder`](https://graphql-markdown.dev/docs/operations/mutations/create-folder)  <badge color="neutral" size="sm" variant="subtle">
+[`createFolder`](https://graphql-markdown.dev/demo-docus/docs/operations/mutations/create-folder)  <badge color="neutral" size="sm" variant="subtle">
 
 mutation
 
@@ -1561,7 +1561,7 @@ mutation
 
 </span>
 
-[`CreateProjectInput`](https://graphql-markdown.dev/docs/types/inputs/create-project-input)  <badge color="neutral" size="sm" variant="subtle">
+[`CreateProjectInput`](https://graphql-markdown.dev/demo-docus/docs/types/inputs/create-project-input)  <badge color="neutral" size="sm" variant="subtle">
 
 input
 
@@ -1573,7 +1573,7 @@ input
 
 </span>
 
-[`deprecated`](https://graphql-markdown.dev/docs/types/directives/deprecated)  <badge color="neutral" size="sm" variant="subtle">
+[`deprecated`](https://graphql-markdown.dev/demo-docus/docs/types/directives/deprecated)  <badge color="neutral" size="sm" variant="subtle">
 
 directive
 
@@ -1585,7 +1585,7 @@ directive
 
 </span>
 
-[`deprecatedType`](https://graphql-markdown.dev/docs/types/directives/deprecated-type)  <badge color="neutral" size="sm" variant="subtle">
+[`deprecatedType`](https://graphql-markdown.dev/demo-docus/docs/types/directives/deprecated-type)  <badge color="neutral" size="sm" variant="subtle">
 
 directive
 
@@ -1597,7 +1597,7 @@ directive
 
 </span>
 
-[`example`](https://graphql-markdown.dev/docs/types/directives/example)  <badge color="neutral" size="sm" variant="subtle">
+[`example`](https://graphql-markdown.dev/demo-docus/docs/types/directives/example)  <badge color="neutral" size="sm" variant="subtle">
 
 directive
 
@@ -1609,7 +1609,7 @@ directive
 
 </span>
 
-[`exampleResponse`](https://graphql-markdown.dev/docs/types/directives/example-response)  <badge color="neutral" size="sm" variant="subtle">
+[`exampleResponse`](https://graphql-markdown.dev/demo-docus/docs/types/directives/example-response)  <badge color="neutral" size="sm" variant="subtle">
 
 directive
 
@@ -1621,7 +1621,7 @@ directive
 
 </span>
 
-[`exampleVariables`](https://graphql-markdown.dev/docs/types/directives/example-variables)  <badge color="neutral" size="sm" variant="subtle">
+[`exampleVariables`](https://graphql-markdown.dev/demo-docus/docs/types/directives/example-variables)  <badge color="neutral" size="sm" variant="subtle">
 
 directive
 
@@ -1633,7 +1633,7 @@ directive
 
 </span>
 
-[`Folder`](https://graphql-markdown.dev/docs/types/objects/folder)  <badge color="neutral" size="sm" variant="subtle">
+[`Folder`](https://graphql-markdown.dev/demo-docus/docs/types/objects/folder)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -1645,7 +1645,7 @@ object
 
 </span>
 
-[`LegacyProject`](https://graphql-markdown.dev/docs/types/objects/legacy-project)  <badge color="neutral" size="sm" variant="subtle">
+[`LegacyProject`](https://graphql-markdown.dev/demo-docus/docs/types/objects/legacy-project)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -1657,7 +1657,7 @@ object
 
 </span>
 
-[`Project`](https://graphql-markdown.dev/docs/types/objects/project)  <badge color="neutral" size="sm" variant="subtle">
+[`Project`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -1669,7 +1669,7 @@ object
 
 </span>
 
-[`search`](https://graphql-markdown.dev/docs/operations/queries/search)  <badge color="neutral" size="sm" variant="subtle">
+[`search`](https://graphql-markdown.dev/demo-docus/docs/operations/queries/search)  <badge color="neutral" size="sm" variant="subtle">
 
 query
 
@@ -1681,7 +1681,7 @@ query
 
 </span>
 
-[`specifiedBy`](https://graphql-markdown.dev/docs/types/directives/specified-by)  <badge color="neutral" size="sm" variant="subtle">
+[`specifiedBy`](https://graphql-markdown.dev/demo-docus/docs/types/directives/specified-by)  <badge color="neutral" size="sm" variant="subtle">
 
 directive
 
@@ -1693,7 +1693,7 @@ directive
 
 </span>
 
-[`User`](https://graphql-markdown.dev/docs/types/objects/user)  <badge color="neutral" size="sm" variant="subtle">
+[`User`](https://graphql-markdown.dev/demo-docus/docs/types/objects/user)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -1714,21 +1714,21 @@ union SearchResult = Folder | Project | User
 
 ### Possible types
 
-#### [`SearchResult`.`Folder`](https://graphql-markdown.dev/docs/types/objects/folder) <badge color="neutral" size="sm" variant="subtle">object</badge>
+#### [`SearchResult`.`Folder`](https://graphql-markdown.dev/demo-docus/docs/types/objects/folder) <badge color="neutral" size="sm" variant="subtle">object</badge>
 
 A virtual folder used to organize workspace resources.
 
-#### [`SearchResult`.`Project`](https://graphql-markdown.dev/docs/types/objects/project) <badge color="neutral" size="sm" variant="subtle">object</badge>
+#### [`SearchResult`.`Project`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project) <badge color="neutral" size="sm" variant="subtle">object</badge>
 
 A unit of work tracked in the workspace.
 
-#### [`SearchResult`.`User`](https://graphql-markdown.dev/docs/types/objects/user) <badge color="neutral" size="sm" variant="subtle">object</badge>
+#### [`SearchResult`.`User`](https://graphql-markdown.dev/demo-docus/docs/types/objects/user) <badge color="neutral" size="sm" variant="subtle">object</badge>
 
 A workspace member who owns and collaborates on projects.
 
 ### Returned By
 
-[`search`](https://graphql-markdown.dev/docs/operations/queries/search)  <badge color="neutral" size="sm" variant="subtle">
+[`search`](https://graphql-markdown.dev/demo-docus/docs/operations/queries/search)  <badge color="neutral" size="sm" variant="subtle">
 
 query
 
@@ -1765,13 +1765,13 @@ Explore a workspace schema generated by GraphQL-Markdown for Docus, with operati
 </template>
 
 <template v-slot:links="">
-<u-button color="primary" size="xl" to="https://graphql-markdown.dev/docs">
+<u-button color="primary" size="xl" to="https://graphql-markdown.dev/demo-docus/docs">
 
 Explore the API
 
 </u-button>
 
-<u-button color="neutral" size="xl" to="https://graphql-markdown.dev/docs/operations/queries/projects" variant="outline">
+<u-button color="neutral" size="xl" to="https://graphql-markdown.dev/demo-docus/docs/operations/queries/projects" variant="outline">
 
 View an example
 
@@ -1787,11 +1787,11 @@ View an example
 
 ## Resources for Agents
 
-- [API catalog: every service document this site publishes](https://graphql-markdown.dev/.well-known/api-catalog)
-- [Sitemap (XML)](https://graphql-markdown.dev/sitemap.xml)
-- [Sitemap (Markdown): every page on the site](https://graphql-markdown.dev/sitemap.md)
-- [MCP server card: MCP endpoint at https://graphql-markdown.dev/mcp](https://graphql-markdown.dev/.well-known/mcp/server-card.json)
-- [MCP endpoint (streamable HTTP)](https://graphql-markdown.dev/mcp)
-- [llms.txt: index of the documentation for LLMs](https://graphql-markdown.dev/llms.txt)
-- [llms-full.txt: the full documentation as a single file](https://graphql-markdown.dev/llms-full.txt)
-- [OpenAPI document: every route this site serves to agents](https://graphql-markdown.dev/openapi.json)
+- [API catalog: every service document this site publishes](https://graphql-markdown.dev/demo-docus/.well-known/api-catalog)
+- [Sitemap (XML)](https://graphql-markdown.dev/demo-docus/sitemap.xml)
+- [Sitemap (Markdown): every page on the site](https://graphql-markdown.dev/demo-docus/sitemap.md)
+- [MCP server card: MCP endpoint at https://graphql-markdown.dev/demo-docus/mcp](https://graphql-markdown.dev/demo-docus/.well-known/mcp/server-card.json)
+- [MCP endpoint (streamable HTTP)](https://graphql-markdown.dev/demo-docus/mcp)
+- [llms.txt: index of the documentation for LLMs](https://graphql-markdown.dev/demo-docus/llms.txt)
+- [llms-full.txt: the full documentation as a single file](https://graphql-markdown.dev/demo-docus/llms-full.txt)
+- [OpenAPI document: every route this site serves to agents](https://graphql-markdown.dev/demo-docus/openapi.json)

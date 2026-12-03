@@ -1,6 +1,6 @@
 ---
 title: "projects"
-canonical_url: "https://graphql-markdown.dev/docs/operations/queries/projects"
+canonical_url: "https://graphql-markdown.dev/demo-docus/docs/operations/queries/projects"
 ---
 # projects
 
@@ -15,17 +15,17 @@ projects(
 
 ### Arguments
 
-#### `projects`.`status`<span className="gqlmd-mdx-bullet">●</span>[`ProjectStatus`](https://graphql-markdown.dev/docs/types/enums/project-status) <badge color="neutral" size="sm" variant="subtle">enum</badge>
+#### `projects`.`status`<span className="gqlmd-mdx-bullet">●</span>[`ProjectStatus`](https://graphql-markdown.dev/demo-docus/docs/types/enums/project-status) <badge color="neutral" size="sm" variant="subtle">enum</badge>
 
 Limit results to projects in this lifecycle stage.
 
-#### `projects`.`limit`<span className="gqlmd-mdx-bullet">●</span>[`Int`](https://graphql-markdown.dev/docs/types/scalars/int) <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `projects`.`limit`<span className="gqlmd-mdx-bullet">●</span>[`Int`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/int) <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 Maximum number of projects to return. Defaults to 20.
 
 ### Type
 
-#### [`ProjectConnection`](https://graphql-markdown.dev/docs/types/objects/project-connection) <badge color="neutral" size="sm" variant="subtle">object</badge>
+#### [`ProjectConnection`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project-connection) <badge color="neutral" size="sm" variant="subtle">object</badge>
 
 A paginated project result set.
 
@@ -52,4 +52,4 @@ query ListActiveProjects($status: ProjectStatus) {
 
 ## Sitemap
 
-See the full [sitemap](https://graphql-markdown.dev/sitemap.md) for all pages.
+See the full [sitemap](https://graphql-markdown.dev/demo-docus/sitemap.md) for all pages.

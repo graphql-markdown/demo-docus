@@ -1,6 +1,6 @@
 ---
 title: "ID"
-canonical_url: "https://graphql-markdown.dev/docs/types/scalars/id"
+canonical_url: "https://graphql-markdown.dev/demo-docus/docs/types/scalars/id"
 ---
 # ID
 
@@ -12,7 +12,7 @@ scalar ID
 
 ### Member Of
 
-[`archiveProject`](https://graphql-markdown.dev/docs/operations/mutations/archive-project)  <badge color="neutral" size="sm" variant="subtle">
+[`archiveProject`](https://graphql-markdown.dev/demo-docus/docs/operations/mutations/archive-project)  <badge color="neutral" size="sm" variant="subtle">
 
 mutation
 
@@ -24,7 +24,7 @@ mutation
 
 </span>
 
-[`createFolder`](https://graphql-markdown.dev/docs/operations/mutations/create-folder)  <badge color="neutral" size="sm" variant="subtle">
+[`createFolder`](https://graphql-markdown.dev/demo-docus/docs/operations/mutations/create-folder)  <badge color="neutral" size="sm" variant="subtle">
 
 mutation
 
@@ -36,7 +36,7 @@ mutation
 
 </span>
 
-[`CreateProjectInput`](https://graphql-markdown.dev/docs/types/inputs/create-project-input)  <badge color="neutral" size="sm" variant="subtle">
+[`CreateProjectInput`](https://graphql-markdown.dev/demo-docus/docs/types/inputs/create-project-input)  <badge color="neutral" size="sm" variant="subtle">
 
 input
 
@@ -48,7 +48,7 @@ input
 
 </span>
 
-[`folder`](https://graphql-markdown.dev/docs/operations/queries/folder)  <badge color="neutral" size="sm" variant="subtle">
+[`folder`](https://graphql-markdown.dev/demo-docus/docs/operations/queries/folder)  <badge color="neutral" size="sm" variant="subtle">
 
 query
 
@@ -60,7 +60,7 @@ query
 
 </span>
 
-[`Folder`](https://graphql-markdown.dev/docs/types/objects/folder)  <badge color="neutral" size="sm" variant="subtle">
+[`Folder`](https://graphql-markdown.dev/demo-docus/docs/types/objects/folder)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -72,7 +72,7 @@ object
 
 </span>
 
-[`folderCreated`](https://graphql-markdown.dev/docs/operations/subscriptions/folder-created)  <badge color="neutral" size="sm" variant="subtle">
+[`folderCreated`](https://graphql-markdown.dev/demo-docus/docs/operations/subscriptions/folder-created)  <badge color="neutral" size="sm" variant="subtle">
 
 subscription
 
@@ -84,7 +84,7 @@ subscription
 
 </span>
 
-[`LegacyProject`](https://graphql-markdown.dev/docs/types/objects/legacy-project)  <badge color="neutral" size="sm" variant="subtle">
+[`LegacyProject`](https://graphql-markdown.dev/demo-docus/docs/types/objects/legacy-project)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -96,7 +96,7 @@ object
 
 </span>
 
-[`Node`](https://graphql-markdown.dev/docs/types/interfaces/node)  <badge color="neutral" size="sm" variant="subtle">
+[`Node`](https://graphql-markdown.dev/demo-docus/docs/types/interfaces/node)  <badge color="neutral" size="sm" variant="subtle">
 
 interface
 
@@ -108,7 +108,7 @@ interface
 
 </span>
 
-[`Project`](https://graphql-markdown.dev/docs/types/objects/project)  <badge color="neutral" size="sm" variant="subtle">
+[`Project`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -120,7 +120,7 @@ object
 
 </span>
 
-[`projectChanged`](https://graphql-markdown.dev/docs/operations/subscriptions/project-changed)  <badge color="neutral" size="sm" variant="subtle">
+[`projectChanged`](https://graphql-markdown.dev/demo-docus/docs/operations/subscriptions/project-changed)  <badge color="neutral" size="sm" variant="subtle">
 
 subscription
 
@@ -132,7 +132,7 @@ subscription
 
 </span>
 
-[`User`](https://graphql-markdown.dev/docs/types/objects/user)  <badge color="neutral" size="sm" variant="subtle">
+[`User`](https://graphql-markdown.dev/demo-docus/docs/types/objects/user)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -145,4 +145,4 @@ object
 
 ## Sitemap
 
-See the full [sitemap](https://graphql-markdown.dev/sitemap.md) for all pages.
+See the full [sitemap](https://graphql-markdown.dev/demo-docus/sitemap.md) for all pages.

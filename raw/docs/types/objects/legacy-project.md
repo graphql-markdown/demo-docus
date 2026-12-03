@@ -1,6 +1,6 @@
 ---
 title: "LegacyProject"
-canonical_url: "https://graphql-markdown.dev/docs/types/objects/legacy-project"
+canonical_url: "https://graphql-markdown.dev/demo-docus/docs/types/objects/legacy-project"
 ---
 # LegacyProject
 
@@ -15,7 +15,7 @@ Use Project instead for active workspace work.
 <accordion>
 <accordion-item icon="i-lucide-archive" label="Deprecated">
 
-Replaced by [`Project`](https://graphql-markdown.dev/docs/types/objects/project) to support ownership and lifecycle status.
+Replaced by [`Project`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project) to support ownership and lifecycle status.
 
 </accordion-item>
 </accordion>
@@ -29,11 +29,11 @@ type LegacyProject {
 
 ### Fields
 
-#### `LegacyProject`.`id`<span className="gqlmd-mdx-bullet">●</span>[`ID!`](https://graphql-markdown.dev/docs/types/scalars/id) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `LegacyProject`.`id`<span className="gqlmd-mdx-bullet">●</span>[`ID!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/id) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The unique identifier of the legacy project.
 
-#### `LegacyProject`.`name`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
+#### `LegacyProject`.`name`<span className="gqlmd-mdx-bullet">●</span>[`String!`](https://graphql-markdown.dev/demo-docus/docs/types/scalars/string) <badge color="primary" size="sm" variant="subtle">non-null</badge> <badge color="neutral" size="sm" variant="subtle">scalar</badge>
 
 The legacy project name.
 
@@ -48,4 +48,4 @@ The legacy project name.
 
 ## Sitemap
 
-See the full [sitemap](https://graphql-markdown.dev/sitemap.md) for all pages.
+See the full [sitemap](https://graphql-markdown.dev/demo-docus/sitemap.md) for all pages.

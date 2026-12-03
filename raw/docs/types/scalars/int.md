@@ -1,6 +1,6 @@
 ---
 title: "Int"
-canonical_url: "https://graphql-markdown.dev/docs/types/scalars/int"
+canonical_url: "https://graphql-markdown.dev/demo-docus/docs/types/scalars/int"
 ---
 # Int
 
@@ -12,7 +12,7 @@ scalar Int
 
 ### Member Of
 
-[`folders`](https://graphql-markdown.dev/docs/operations/queries/folders)  <badge color="neutral" size="sm" variant="subtle">
+[`folders`](https://graphql-markdown.dev/demo-docus/docs/operations/queries/folders)  <badge color="neutral" size="sm" variant="subtle">
 
 query
 
@@ -24,7 +24,7 @@ query
 
 </span>
 
-[`ProjectConnection`](https://graphql-markdown.dev/docs/types/objects/project-connection)  <badge color="neutral" size="sm" variant="subtle">
+[`ProjectConnection`](https://graphql-markdown.dev/demo-docus/docs/types/objects/project-connection)  <badge color="neutral" size="sm" variant="subtle">
 
 object
 
@@ -36,7 +36,7 @@ object
 
 </span>
 
-[`projects`](https://graphql-markdown.dev/docs/operations/queries/projects)  <badge color="neutral" size="sm" variant="subtle">
+[`projects`](https://graphql-markdown.dev/demo-docus/docs/operations/queries/projects)  <badge color="neutral" size="sm" variant="subtle">
 
 query
 
@@ -49,4 +49,4 @@ query
 
 ## Sitemap
 
-See the full [sitemap](https://graphql-markdown.dev/sitemap.md) for all pages.
+See the full [sitemap](https://graphql-markdown.dev/demo-docus/sitemap.md) for all pages.
