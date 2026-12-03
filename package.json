@@ -20,9 +20,9 @@
     "@graphql-markdown/printer-legacy": "^1.21.0",
     "@graphql-tools/url-loader": "^10.0.9",
     "better-sqlite3": "^12.11.1",
-    "docus": "^5.15.0",
+    "docus": "^5.15.1",
     "graphql": "^17.1.0",
-    "nuxt": "^4.6.4"
+    "nuxt": "^4.7.0"
   },
   "devDependencies": {
     "@argos-ci/playwright": "^7.10.2",
