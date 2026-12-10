@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{ai as e,jr as t,ni as n,p as r,yi as i}from"#entry";import{t as a}from"./DtN8elCn.js";var o={};function s(r,o){return n(),t(a,{class:`flex-1 min-h-auto`},{default:i(()=>[e(r.$slots,`default`)]),_:3})}var c=r(o,[[`render`,s]]);export{c as default};
