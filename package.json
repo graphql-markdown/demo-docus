@@ -28,5 +28,10 @@
     "@argos-ci/playwright": "^8.0.3",
     "@playwright/test": "^1.66.0",
     "serve": "^14.2.8"
+  },
+  "overrides": {
+    "unctx@3": {
+      "magic-string": "^1.4.5"
+    }
   }
 }
