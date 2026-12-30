@@ -25,7 +25,7 @@
     "nuxt": "^4.7.1"
   },
   "devDependencies": {
-    "@argos-ci/playwright": "^8.3.1",
+    "@argos-ci/playwright": "^8.3.2",
     "@playwright/test": "^1.66.1",
     "serve": "^14.2.8"
   },
